@@ -1,12 +1,6 @@
 name: Publish Extension
 on:
   workflow_dispatch:
-  push:
-    branches: main
-    paths:
-      - "src/**"
-      - ".github/workflows/main.yaml"
-      - "package.json"
 
 env:
   GITHUB_TOKEN: ${{ secrets.ROAMJS_RELEASE_TOKEN }}
